@@ -1,0 +1,17 @@
+# Sensational news!
+
+爆炸性新闻
+
+REPORTER: Have you just made a new film, Miss Marsh?
+
+MISS MARSH: Yes, I have.
+
+REPORTER: Are you going to make another?
+
+MISS MARSH: No, I'm not. I'm going to retire. I feel very tired. I don't want to make another film for a long time.
+
+KATE: Let's buy a newspaper, Liz. Listen to this!
+
+'Karen Marsh: Sensational News! By our reporter, Alan Jones. Karen Marsh arrived at London Airport today. She was wearing a blue dress and a mink coat. She told me she had just made a new film. She said she was not going to make another. She said she was going to retire. She told reporters she felt very tired and didn't want to make another film for a long time.'
+
+LIZ: I wonder why!

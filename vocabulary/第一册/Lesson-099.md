@@ -1,0 +1,29 @@
+# Ow!
+
+啊哟！
+
+ANDY: Ow!
+
+LUCY: What's the matter, Andy?
+
+ANDY: I slipped and fell downstairs.
+
+LUCY: Have you hurt yourself?
+
+ANDY: Yes, I have.
+
+I think that I've hurt my back.
+
+LUCY: Try and stand up.
+
+Can you stand up?
+
+ANDY: I'm afraid that I can't.
+
+LUCY: I think that the doctor had better see you.
+
+I'll phone Dr. Carter.
+
+LUCY: The doctor says that he will come at once.
+
+I'm sure that you need an X-ray, Andy.

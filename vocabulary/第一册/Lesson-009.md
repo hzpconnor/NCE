@@ -1,0 +1,25 @@
+# How are you today?
+
+你今天好吗？
+
+Hello, Helen.
+
+How are you today?
+
+I'm very well, thank you. And you?
+
+I'm fine, thanks.
+
+How is Tony?
+
+He's fine, thanks. How's Emma?
+
+She's very well, too, Helen.
+
+Goodbye, Helen.
+
+Nice to see you.
+
+Nice to see you, too, Steven.
+
+Goodbye.

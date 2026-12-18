@@ -1,0 +1,19 @@
+# Which book?
+
+哪一本书？
+
+Give me a book please, Jane.
+
+Which book?
+
+This one?
+
+No, not that one. The red one.
+
+This one?
+
+Yes, please.
+
+Here you are.
+
+Thank you.
